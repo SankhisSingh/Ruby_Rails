@@ -1,0 +1,91 @@
+#Ruby Syntax, Variables and Data Types
+Ruby is a high-level, dynamically typed, object-oriented programming language.
+
+It was designed to make programming easier and more expressive.
+name = "Sankhi"
+age = 22
+
+puts "My name is #{name}"
+puts "My age is #{age}"
+Ruby doesn't require you to declare the data type of a variable.
+Variables
+A variable is a name that references an object.
+name = "Sankhi"
+age = 22
+salary = 15000
+is_employee = true
+Ruby has different variable types based on naming conventions:
+Type	    Syntax	        Usage
+Local    	name	          Inside methods and blocks
+Instance	@name          	Object-specific data
+Class   	@@count       	Shared class-level state
+Global  	$name         	Global scope
+class User
+  def initialize(name)
+    @name = name
+  end
+
+  def display
+    puts @name
+  end
+end
+
+user = User.new("Sankhi")
+user.display
+Here, @name is an instance variable.
+
+Rails connection: When you write @user inside a Rails controller, you are using an instance variable to make data available to the corresponding view.
+
+3. Data Types
+Ruby treats everything as an object.
+
+Important data types:
+name = "Sankhi"       # String
+age = 22              # Integer
+salary = 15000.50     # Float
+active = true         # Boolean
+nothing = nil         # NilClass
+
+You can check an object's class:
+puts name.class
+puts age.class
+puts salary.class
+puts active.class
+puts nothing.class
+
+nil means the absence of a value.
+
+In Rails, you will frequently encounter nil when a database field has no value or a record cannot be found.
+
+
+puts "Eligible" if age >= 18
+
+
+And:
+unless age < 18
+  puts "Eligible"
+end
+5. Loops
+Ruby supports several looping mechanisms.
+5.times do |i|
+  puts i
+end
+
+for i in 1..5
+  puts i
+end
+
+while age < 25
+  age += 1
+end
+
+
+
+
+
+
+
+
+
+
+
